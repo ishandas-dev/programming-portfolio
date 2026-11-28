@@ -1,0 +1,5 @@
+# Series
+
+- Alternate
+- Cubic
+- Square
